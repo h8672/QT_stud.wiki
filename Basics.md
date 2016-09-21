@@ -1,0 +1,1 @@
+Here we put something basic about QT
